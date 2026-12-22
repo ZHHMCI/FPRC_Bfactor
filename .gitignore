@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/logs/
+/results/
+/data/ca/
+/data/ca_blind/
+/data/features_fprc_linear_12d/
+/data/features_fprc_blind_12d/
+/data/features_blind_24d/
+*.tmp
+.DS_Store
